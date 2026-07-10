@@ -1,5 +1,7 @@
 # Dynamic Window Approach (DWA) — reactive local navigation for mobile robots
 
+<img width="1560" height="756" alt="out" src="https://github.com/user-attachments/assets/d6b830ff-eb23-428c-8e8e-d5366f91e735" />
+
 A modular, vectorized and heavily documented implementation of the DWA
 algorithm proposed in:
 
