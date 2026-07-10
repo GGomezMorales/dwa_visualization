@@ -1,0 +1,25 @@
+"""Dark color theme for the matplotlib visualization."""
+
+FIGURE_BG = "#0e1117"
+PANEL_BG = "#0e1117"
+VEL_PANEL_BG = "#05070a"
+
+TEXT = "#e6edf3"
+TEXT_MUTED = "#9aa4af"
+TICKS = "#6b7580"
+SPINES = "#2a2f37"
+GRID = "#1c2128"
+
+OBSTACLE = "#e5534b"
+GOAL = "#3fb950"
+GLOBAL_PATH = "#8b949e"
+CARROT = "#d2a8ff"
+CANDIDATE_ARCS = "#58a6ff"
+BEST_ARC = "#f2cc60"
+TRAJECTORY = "#58a6ff"
+ROBOT = "#e6edf3"
+CURRENT_VEL = "#58a6ff"
+OPTIMUM = "#ff7b72"
+DYNAMIC_WINDOW = "#f2cc60"
+
+LEGEND_BG = "#161b22"
